@@ -1,0 +1,65 @@
+{
+  "roadmap": [
+    {
+      "week": 1,
+      "goal": "Develop a foundational understanding of international trade concepts and terminology",
+      "topics": ["Basic trade theories (comparative advantage, absolute advantage)", "Key international trade terminology (tariffs, quotas, embargoes)", "Major international trade organizations (WTO, IMF, World Bank)"],
+      "practice": ["Read introductory materials on trade theories and summarize key takeaways", "Create a glossary of essential international trade terms", "Review and analyze recent international trade disputes to identify root causes"]
+    },
+    {
+      "week": 2,
+      "goal": "Learn about trade regulations, agreements, and compliance",
+      "topics": ["Regional trade agreements (NAFTA/USMCA, EU, ASEAN)", "Customs regulations and duties", "Restricted party screening and compliance requirements"],
+      "practice": ["Research a specific regional trade agreement and present key provisions", "Compare customs procedures for different countries", "Practice identifying restricted parties and potential compliance red flags"]
+    },
+    {
+      "week": 3,
+      "goal": "Understand import and export procedures and documentation",
+      "topics": ["Incoterms and their applications", "Essential shipping documents (commercial invoice, packing list)", "Export licensing and documentation"],
+      "practice": ["Draft mock commercial invoices and packing lists", "Identify appropriate Incoterms for various trade scenarios", "Study real-world export documentation processes for specific industries"]
+    },
+    {
+      "week": 4,
+      "goal": "Explore risk management and finance in international trade",
+      "topics": ["Trade finance instruments (letters of credit, guarantees)", "Currency risks and hedging strategies", "Political and commercial risk assessment"],
+      "practice": ["Prepare a sample letter of credit and explain its clauses", "Calculate potential currency risk impact using currency exchange scenarios", "Conduct a political risk assessment for expanding into a new market"]
+    },
+    {
+      "week": 5,
+      "goal": "Delve into supply chain management and logistics in global contexts",
+      "topics": ["Global supply chain strategies", "Transportation and logistics management", "Warehouse and inventory control for international operations"],
+      "practice": ["Chart a global supply chain map and identify potential bottlenecks", "Compare different modes of transportation for cost-effectiveness", "Develop a basic inventory management plan for an international product line"]
+    },
+    {
+      "week": 6,
+      "goal": "Prepare comprehensive market entry strategies and consulting advice",
+      "topics": ["Market research and entry strategies", "Cultural and legal considerations in international trade", "Consulting frameworks for advising clients"],
+      "practice": ["Draft a market entry plan for a chosen country", "Conduct a cultural analysis to anticipate potential market pitfalls", "Role-play as a consultant advising a client on global expansion"]
+    }
+  ],
+  "certification": [
+    {
+      "title": "Certified International Trade Professional (CITP)",
+      "provider": "FITT (Forum for International Trade Training)",
+      "description": "Recognition of competency and expertise in international business, trade finance, logistics, and marketing",
+      "link": "https://fittfortrade.com/citp-designation",
+      "logo": "citp-logo.png"
+    }
+  ],
+  "resource": [
+    {
+      "title": "International Trade Centre (ITC)",
+      "provider": "ITC",
+      "description": "Offers market analysis tools, country insights, and trade statistics",
+      "link": "https://intracen.org/",
+      "logo": "itc-logo.png"
+    },
+    {
+      "title": "Export.gov",
+      "provider": "U.S. Department of Commerce",
+      "description": "Provides resources on export processes, compliance, and market research",
+      "link": "https://www.export.gov/",
+      "logo": "exportgov-logo.png"
+    }
+  ]
+}

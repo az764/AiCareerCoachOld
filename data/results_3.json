@@ -1,0 +1,58 @@
+{
+  "jobs": [
+    {
+      "title": "Head of Science Department",
+      "salary_range": "£40,000 - £50,000",
+      "summary": "Lead and manage a school's science department while developing curricula, supervising teachers, and ensuring high educational standards.",
+      "skills_you_have": ["Classroom Management", "Science Curriculum Expertise", "Team Leadership"],
+      "skills_to_learn": ["Budget Management", "Policy Development", "Advanced Education Administration"],
+      "percentage_match": "85%",
+      "reason": "Your extensive teaching experience and leadership skills align well with developing and overseeing a science department.",
+      "icon": "chalkboard-teacher"
+    },
+    {
+      "title": "Instructional Designer (Science Focus)",
+      "salary_range": "£35,000 - £45,000",
+      "summary": "Develop engaging science-focused educational content and curricula for digital platforms, utilizing pedagogical best practices and instructional technology.",
+      "skills_you_have": ["Curriculum Design", "Experiment-Based Learning", "Technology Integration"],
+      "skills_to_learn": ["E-Learning Software", "UX/UI Principles", "Multimedia Development"],
+      "percentage_match": "80%",
+      "reason": "Your ability to create hands-on lessons and incorporate modern technology is highly applicable to designing engaging online learning experiences.",
+      "icon": "laptop-code"
+    },
+    {
+      "title": "Educational Consultant (STEM)",
+      "salary_range": "£40,000 - £55,000",
+      "summary": "Advise schools and educational institutions on STEM program development, curriculum improvements, and teacher training initiatives.",
+      "skills_you_have": ["STEM Subject Expertise", "Critical Thinking", "Teacher Mentorship"],
+      "skills_to_learn": ["Project Management", "Business Development", "Advanced Data Analysis"],
+      "percentage_match": "75%",
+      "reason": "Your broad knowledge of science subjects, classroom management, and experience with diverse learners suits consulting on STEM strategies.",
+      "icon": "user-tie"
+    },
+    {
+      "title": "E-Learning Specialist (Science Content)",
+      "salary_range": "£35,000 - £45,000",
+      "summary": "Create and manage online science courses, develop interactive modules, and monitor learners’ progress using learning management systems.",
+      "skills_you_have": ["Science Pedagogy", "Hands-On Experimentation", "Instructional Technology"],
+      "skills_to_learn": ["LMS Administration", "Data Analytics", "Web Content Development"],
+      "percentage_match": "80%",
+      "reason": "Your strong foundation in teaching science with technology integration translates effectively into creating engaging e-learning content.",
+      "icon": "book-open"
+    },
+    {
+      "title": "Science Content Writer",
+      "salary_range": "£30,000 - £40,000",
+      "summary": "Produce educational and engaging science-related materials for textbooks, websites, and other media aimed at various audiences.",
+      "skills_you_have": ["Science Communication", "Subject Matter Expertise", "Research"],
+      "skills_to_learn": ["SEO Writing", "Editing Tools", "Marketing Strategies"],
+      "percentage_match": "70%",
+      "reason": "Your strong communication skills and deep science knowledge are ideal for developing clear, accurate, and inspiring written science content.",
+      "icon": "pen-nib"
+    }
+  ],
+  "general": {
+    "soft_skills": ["Collaboration", "Adaptability", "Communication"],
+    "technical_skills": ["Curriculum Design", "Classroom Technology Integration", "Assessment Data Analysis"]
+  }
+}

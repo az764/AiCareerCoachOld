@@ -1,0 +1,79 @@
+{
+  "roadmap": [
+    {
+      "week": 1,
+      "goal": "Gain an overview of customs regulations and understand the roles of key agencies.",
+      "topics": ["Introduction to customs regulations", "Key customs terminology", "Overview of relevant government agencies and international bodies"],
+      "practice": ["Read the official customs regulations in your region", "Create a glossary of common customs-related terms", "Identify the primary roles and responsibilities of customs authorities"]
+    },
+    {
+      "week": 2,
+      "goal": "Develop familiarity with import/export procedures and documentation.",
+      "topics": ["Import procedures and requirements", "Export procedures and requirements", "Essential customs documents and record-keeping"],
+      "practice": ["Review sample import/export documentation (e.g., commercial invoice, packing list)", "List common errors that occur in documentation", "Practice filling out a sample customs declaration form"]
+    },
+    {
+      "week": 3,
+      "goal": "Learn about tariff classification and valuation for accurate duty calculations.",
+      "topics": ["Tariff classification systems (e.g., HS code)", "Customs valuation methods", "Determining and applying duty rates"],
+      "practice": ["Classify a list of goods using the Harmonized System codes", "Calculate duties for sample shipments", "Compare different valuation methods and discuss scenarios where each applies"]
+    },
+    {
+      "week": 4,
+      "goal": "Understand preferential trade agreements and free trade zones.",
+      "topics": ["Preferential trade agreements (PTAs)", "Free trade zones (FTZs)", "Rules of origin"],
+      "practice": ["Analyze a case study of a trade agreement (e.g., USMCA, EU trade deals)", "Identify benefits and requirements for using a free trade zone", "Determine applicable rules of origin for a hypothetical product"]
+    },
+    {
+      "week": 5,
+      "goal": "Examine customs enforcement measures and compliance requirements.",
+      "topics": ["Customs audits and compliance checks", "Penalties and dispute resolution", "Best practices in record-keeping and reporting"],
+      "practice": ["Study real-world customs violations and their resolutions", "Compile a checklist for internal customs compliance", "Conduct a mock customs compliance audit"]
+    },
+    {
+      "week": 6,
+      "goal": "Enhance strategic policy development and risk management skills.",
+      "topics": ["Developing internal customs policies", "Identifying and mitigating risks in trade", "Emerging trends and technology in customs compliance"],
+      "practice": ["Draft a sample customs policy for an organization’s supply chain", "Map out potential risk scenarios and propose mitigation strategies", "Research new technologies (e.g., blockchain) that impact customs processes"]
+    }
+  ],
+  "certification": [
+    {
+      "title": "Certified Customs Specialist (CCS)",
+      "provider": "National Customs Brokers & Forwarders Association of America (NCBFAA)",
+      "description": "Comprehensive program focused on regulations, operational compliance, and trade policy.",
+      "link": "https://www.ncbfaa.org",
+      "logo": "ccs.png"
+    },
+    {
+      "title": "Advanced Certificate in Customs Compliance",
+      "provider": "International Chamber of Commerce",
+      "description": "Provides in-depth knowledge of global customs standards and compliance strategies.",
+      "link": "https://iccwbo.org",
+      "logo": "icc.png"
+    }
+  ],
+  "resource": [
+    {
+      "title": "Customs Clearance Handbook",
+      "provider": "World Customs Organization",
+      "description": "A reference guide for professionals dealing with customs procedures worldwide.",
+      "link": "http://www.wcoomd.org",
+      "logo": "wco.png"
+    },
+    {
+      "title": "Trade Compliance Courses",
+      "provider": "Coursera",
+      "description": "Online courses covering international trade compliance, tariffs, and logistics.",
+      "link": "https://www.coursera.org",
+      "logo": "coursera-trade.png"
+    },
+    {
+      "title": "Doing Business Guide",
+      "provider": "World Bank",
+      "description": "Offers detailed insights on import/export procedures across multiple countries.",
+      "link": "https://www.doingbusiness.org",
+      "logo": "wb.png"
+    }
+  ]
+}

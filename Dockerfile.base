@@ -1,0 +1,21 @@
+FROM rocker/r-ver:4.1.2
+
+# System dependencies
+RUN apt-get update && apt-get install -y \
+    libcurl4-openssl-dev libssl-dev libxml2-dev \
+    libfontconfig1-dev libharfbuzz-dev libfribidi-dev \
+    libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev \
+    pandoc pandoc-citeproc libcairo2-dev libxt-dev xtail wget
+
+# Install R packages manager
+RUN R -e "install.packages('renv', repos = 'https://cloud.r-project.org')"
+
+# Copy renv files to install project dependencies
+COPY renv.lock /app/renv.lock
+COPY renv /app/renv
+WORKDIR /app
+
+# Restore dependencies
+RUN R -e "renv::restore(prompt = FALSE)"
+
+# Keep this image around to avoid reinstalling

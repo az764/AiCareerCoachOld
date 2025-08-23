@@ -1,0 +1,68 @@
+{
+  "jobs": [
+    {
+      "title": "Customs Policy Analyst",
+      "salary_range": "£25,000 - £35,000",
+      "summary": "Develop and refine customs regulations, analyze policy impacts, and recommend improvements to ensure efficient and compliant border operations.",
+      "skills_you_have": ["Policy Analysis", "Regulatory Framework Knowledge", "Collaboration"],
+      "skills_to_learn": ["Advanced Data Analytics", "Digital Enforcement Tools", "Project Management"],
+      "percentage_match": "80%",
+      "reason": "Your background in customs law and policy advisory matches well with analytical and policy-focused roles.",
+      "icon": "balance-scale"
+    },
+    {
+      "title": "Trade Compliance Specialist",
+      "salary_range": "£30,000 - £38,000",
+      "summary": "Oversee compliance with trade regulations, advise on import/export requirements, and collaborate with stakeholders to minimize compliance risks.",
+      "skills_you_have": ["Compliance Management", "Customs Law Familiarity", "Stakeholder Engagement"],
+      "skills_to_learn": ["Export Control Regulations", "Global Trade Software", "Risk Assessment Techniques"],
+      "percentage_match": "85%",
+      "reason": "Your expertise in customs and trade policy translates easily into ensuring organizational adherence to trade regulations.",
+      "icon": "file-contract"
+    },
+    {
+      "title": "International Trade Consultant",
+      "salary_range": "£35,000 - £45,000",
+      "summary": "Provide guidance on international trade policies, assist clients with customs procedures, and help optimize global supply chain strategies.",
+      "skills_you_have": ["Strategic Advisory", "International Agreements", "Economic Impact Analysis"],
+      "skills_to_learn": ["Global Market Research", "Consulting Methodologies", "Client Relationship Management"],
+      "percentage_match": "75%",
+      "reason": "Your strong understanding of trade agreements and economic impacts positions you well to offer strategic consulting services.",
+      "icon": "globe"
+    },
+    {
+      "title": "Supply Chain Operations Coordinator",
+      "salary_range": "£28,000 - £36,000",
+      "summary": "Manage end-to-end supply chain operations, coordinate shipments, and ensure customs compliance to maintain smooth cross-border trade.",
+      "skills_you_have": ["Trade Process Optimization", "Regulatory Compliance", "Problem-Solving"],
+      "skills_to_learn": ["Logistics Software", "Inventory Management", "Vendor Negotiation"],
+      "percentage_match": "70%",
+      "reason": "Your experience in streamlining trade processes and understanding of compliance can be valuable in an operations-focused role.",
+      "icon": "truck"
+    },
+    {
+      "title": "Border Security & Compliance Officer",
+      "salary_range": "£32,000 - £40,000",
+      "summary": "Oversee security measures at points of entry, ensure adherence to customs regulations, and enhance collaborative efforts with law enforcement agencies.",
+      "skills_you_have": ["Border Security Knowledge", "Compliance Enforcement", "Stakeholder Collaboration"],
+      "skills_to_learn": ["Security Risk Analysis", "Emergency Response", "Technology-Driven Surveillance"],
+      "percentage_match": "80%",
+      "reason": "Your background in enhancing border security and understanding regulatory frameworks aligns well with this compliance-focused role.",
+      "icon": "shield-alt"
+    },
+    {
+      "title": "Government Affairs Specialist",
+      "salary_range": "£33,000 - £42,000",
+      "summary": "Advocate for and shape policy proposals, liaise with government bodies, and ensure alignment of customs regulations with broader legislative objectives.",
+      "skills_you_have": ["Policy Drafting", "Legislative Knowledge", "Communication"],
+      "skills_to_learn": ["Public Speaking", "Lobbying Techniques", "Stakeholder Negotiation"],
+      "percentage_match": "75%",
+      "reason": "Your experience in shaping customs policy and working within civil service structures complements a government-facing role.",
+      "icon": "university"
+    }
+  ],
+  "general": {
+    "soft_skills": ["Communication", "Problem-Solving", "Collaboration"],
+    "technical_skills": ["Customs Law Analysis", "Regulatory Framework Management", "Policy Implementation"]
+  }
+}

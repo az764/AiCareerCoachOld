@@ -1,0 +1,70 @@
+{
+  "roadmap": [
+    {
+      "week": 1,
+      "goal": "Familiarize yourself with cloud computing and data engineering fundamentals",
+      "topics": ["Introduction to Cloud Computing", "Cloud Service Models (IaaS, PaaS, SaaS)", "Basic Data Engineering Concepts"],
+      "practice": ["Set up a free account on a cloud provider (AWS, Azure, or GCP)", "Explore cloud console and basic services", "Review data lifecycle and data engineering basics"]
+    },
+    {
+      "week": 2,
+      "goal": "Understand cloud storage options and best practices for data ingestion",
+      "topics": ["Object Storage (S3, Blob Storage, Google Cloud Storage)", "Database Services (Relational, NoSQL)", "Data Ingestion and ETL/ELT Concepts"],
+      "practice": ["Create and configure cloud storage buckets", "Ingest structured and unstructured data into cloud storage", "Experiment with different database services"]
+    },
+    {
+      "week": 3,
+      "goal": "Start working with cloud data processing services",
+      "topics": ["Serverless Computing (AWS Lambda, Azure Functions, Cloud Functions)", "Data Processing Frameworks (Apache Spark, Hadoop)", "Batch vs. Stream Processing"],
+      "practice": ["Deploy a simple serverless function for data transformation", "Set up a small Spark cluster and run a sample job", "Compare batch and streaming use cases with a real example"]
+    },
+    {
+      "week": 4,
+      "goal": "Learn about orchestration and workflow management",
+      "topics": ["Workflow Orchestration Tools (Airflow, AWS Step Functions, Azure Data Factory)", "Scheduling Pipelines", "Managing Dependencies in Data Workflows"],
+      "practice": ["Create a simple data pipeline in Airflow", "Schedule ETL jobs using step functions or data factory", "Handle job dependencies and notifications"]
+    },
+    {
+      "week": 5,
+      "goal": "Explore data warehousing and data lake architectures",
+      "topics": ["Data Warehouse Solutions (Redshift, BigQuery, Snowflake)", "Data Lake Best Practices", "Partitioning and Partition Pruning"],
+      "practice": ["Load large datasets into a cloud data warehouse", "Design a data lake structure with partitioning", "Optimize queries for cost and performance"]
+    },
+    {
+      "week": 6,
+      "goal": "Develop skills in real-time data pipelines and streaming",
+      "topics": ["Real-Time Data Processing (Kafka, Kinesis, Pub/Sub)", "Streaming Analytics (Apache Flink, Spark Streaming)", "Event-Driven Architectures"],
+      "practice": ["Set up a streaming data pipeline with Kafka or Kinesis", "Write streaming jobs to process and transform data", "Integrate events with serverless functions"]
+    },
+    {
+      "week": 7,
+      "goal": "Implement security and cost optimization strategies for data projects",
+      "topics": ["Identity and Access Management (IAM)", "Data Encryption and Confidentiality", "Cost Management and Monitoring"],
+      "practice": ["Configure IAM roles and policies for least privilege access", "Encrypt data at rest and in transit", "Set up alerts and budgets to monitor cloud spending"]
+    },
+    {
+      "week": 8,
+      "goal": "Learn advanced data engineering and prepare for certification exams",
+      "topics": ["Advanced Analytics (ML/AI Integration)", "Monitoring and Logging for Data Pipelines", "Certification Exam Preparation"],
+      "practice": ["Integrate ML models into existing data pipelines", "Implement custom logging and monitoring dashboards", "Review practice exams and official study guides"]
+    }
+  ],
+  "certification": [
+    {
+      "title": "AWS Certified Data Analytics – Specialty",
+      "provider": "Amazon Web Services",
+      "description": "Validates expertise in data analytics and AWS services for designing and building secure, scalable, and cost-efficient solutions.",
+      "link": "https://aws.amazon.com/certification/certified-data-analytics-specialty/",
+      "logo": "aws-certified-data-analytics-specialty.png"
+    }
+  ],
+  "resource": [
+    {
+      "title": "Google Cloud Certified Professional Data Engineer",
+      "provider": "Google Cloud",
+      "description": "Comprehensive guide and official study materials for the Google Cloud Professional Data Engineer certification.",
+      "link": "https://cloud.google.com/certification/data-engineer",
+      "logo": "google-cloud-data-engineer.png"
+    }
+  ]
+}

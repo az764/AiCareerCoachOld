@@ -1,0 +1,68 @@
+{
+  "jobs": [
+    {
+      "title": "Data Scientist",
+      "salary_range": "£50,000 - £80,000 per year",
+      "summary": "Data Scientists analyze complex datasets to extract meaningful insights. They use statistical methods, machine learning, and programming skills to model data and solve business problems.",
+      "skills_you_have": ["R Programming (Tidyverse, Shiny)", "Data wrangling and visualization", "Python (Intermediate)", "SQL (Advanced)", "AWS (EC2, Lambda, S3)"],
+      "skills_to_learn": ["Advanced machine learning algorithms", "Deep learning (e.g., TensorFlow, PyTorch)", "Big data technologies (e.g., Hadoop, Spark)"],
+      "percentage_match": "85%",
+      "reason": "You have a strong foundation in data analysis and visualization, which is crucial for a Data Scientist role. Your experience with R and Python is valuable, but you need to enhance your skills in advanced machine learning and big data technologies to excel further.",
+      "icon": "chart-line",
+      "progression": "Senior Data Scientist",
+      "progression_salary": "£80,000 - £120,000 per year"
+    },
+    {
+      "title": "Cloud Data Engineer",
+      "salary_range": "£55,000 - £90,000 per year",
+      "summary": "Cloud Data Engineers design, build, and maintain cloud-based infrastructure for data storage, processing, and access. They work with cloud platforms to ensure efficient and scalable data solutions.",
+      "skills_you_have": ["AWS (EC2, S3, Lambda)", "Data engineering", "API development", "SQL"],
+      "skills_to_learn": ["Infrastructure as Code (IaC) tools like Terraform", "Kubernetes and Docker for containerization", "Stream processing tools like Apache Kafka"],
+      "percentage_match": "90%",
+      "reason": "Your expertise in AWS and data engineering makes you a great fit for a Cloud Data Engineer role. To further improve your match, consider learning Infrastructure as Code tools and containerization technologies like Kubernetes and Docker.",
+      "icon": "cloud",
+      "progression": "Senior Cloud Data Engineer",
+      "progression_salary": "£90,000 - £130,000 per year"
+    },
+    {
+      "title": "BI Analyst",
+      "salary_range": "£45,000 - £70,000 per year",
+      "summary": "Business Intelligence (BI) Analysts gather, process, and analyze data to create reports and dashboards. They support decision-making by identifying trends and insights for stakeholders.",
+      "skills_you_have": ["Power BI", "Data visualization", "DAX", "SQL", "Reporting for senior management"],
+      "skills_to_learn": ["Advanced SQL analytics", "Data storytelling and stakeholder management", "ETL (Extract, Transform, Load) tools"],
+      "percentage_match": "75%",
+      "reason": "Your skills in Power BI and data visualization are essential for a BI Analyst role. To increase your suitability, focus on advanced SQL analytics and improving your data storytelling and stakeholder management abilities.",
+      "icon": "chart-bar",
+      "progression": "Senior BI Analyst",
+      "progression_salary": "£70,000 - £100,000 per year"
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "salary_range": "£60,000 - £100,000 per year",
+      "summary": "Machine Learning Engineers build and deploy machine learning models to solve real-world problems. They optimize algorithms and integrate models into production systems.",
+      "skills_you_have": ["Python", "Data wrangling", "Basic machine learning concepts"],
+      "skills_to_learn": ["Deep learning techniques", "Model deployment (MLOps)", "Advanced NLP techniques"],
+      "percentage_match": "80%",
+      "reason": "Your background in Python and basic machine learning concepts is a good start for a Machine Learning Engineer role. To enhance your profile, focus on learning deep learning techniques and model deployment strategies.",
+      "icon": "robot",
+      "progression": "Senior Machine Learning Engineer",
+      "progression_salary": "£100,000 - £150,000 per year"
+    },
+    {
+      "title": "Shiny Consultant",
+      "salary_range": "£40,000 - £70,000 per year (freelance)",
+      "summary": "Shiny Consultants develop custom Shiny applications to help clients visualize data. They focus on building interactive dashboards and web applications for data-driven decision-making.",
+      "skills_you_have": ["R Shiny development", "Data visualization", "Client communication", "Project presentation"],
+      "skills_to_learn": ["Custom Shiny component development (JavaScript integration)", "Scaling Shiny apps for enterprise use", "User experience (UX) design"],
+      "percentage_match": "95%",
+      "reason": "Your expertise in R Shiny development and data visualization makes you an excellent candidate for a Shiny Consultant role. To further improve your match, consider learning custom Shiny component development and scaling Shiny apps for enterprise use.",
+      "icon": "chart-pie",
+      "progression": "Senior Shiny Consultant",
+      "progression_salary": "£70,000 - £100,000 per year"
+    }
+  ],
+  "general": {
+    "technical_skills": ["JavaScript", "SQL", "Python"],
+    "soft_skills": ["Communication", "Teamwork", "Problem-solving"]
+  }
+}

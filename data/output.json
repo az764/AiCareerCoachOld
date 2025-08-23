@@ -1,0 +1,58 @@
+{
+  "jobs": [
+    {
+      "title": "Data Scientist",
+      "salary_range": "£80,000 - £120,000",
+      "summary": "Use machine learning techniques and statistical analyses to generate insights and recommendations for business decisions.",
+      "skills_you_have": ["R Programming", "Data Analysis", "AWS"],
+      "skills_to_learn": ["Advanced Machine Learning", "Big Data Analysis", "Deep Learning"],
+      "percentage_match": "70%",
+      "reason": "Similar needed technical skills",
+      "icon": "database"
+    },
+    {
+      "title": "R Developer",
+      "salary_range": "£75,000 - £105,000",
+      "summary": "Develop and maintain complex R server processes and data products to support business reporting processes.",
+      "skills_you_have": ["R Programming", "Data Analysis", "Shiny"],
+      "skills_to_learn": ["Hadoop", "Scala", "Apache Spark"],
+      "percentage_match": "80%",
+      "reason": "Same domain experience",
+      "icon": "editor"
+    },
+    {
+      "title": "Data Engineer",
+      "salary_range": "£85,000 - £120,000",
+      "summary": "Develop, maintain and test infrastructures for data generation.",
+      "skills_you_have": ["SQL", "AWS", "Python"],
+      "skills_to_learn": ["GCP", "NoSQL Databases", "Real-time Data Processing"],
+      "percentage_match": "75%",
+      "reason": "Skills overlapping in SQL and AWS",
+      "icon": "engine"
+    },
+    {
+      "title": "Data Analyst",
+      "salary_range": "£70,000 - £100,000",
+      "summary": "Analyse numbers, trends, and data and come up with conclusions based on the findings.",
+      "skills_you_have": ["R Programming", "Python", "Power BI"],
+      "skills_to_learn": ["Advanced Excel", "Tableau", "BI Tools"],
+      "percentage_match": "70%",
+      "reason": "Strong analytical background",
+      "icon": "analyse"
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "salary_range": "£90,000 - £130,000",
+      "summary": "Develop and maintain machine learning models for business applications.",
+      "skills_you_have": ["Python", "R Programming", "Data Analysis"],
+      "skills_to_learn": ["TensorFlow", "Keras", "Neural Networks"],
+      "percentage_match": "70%",
+      "reason": "Machine learning module in data science course",
+      "icon": "machine-learning"
+    }
+  ],
+  "general": {
+    "soft_skills": ["Communication", "Problem Solving", "Teamwork"],
+    "technical_skills": ["R Programming", "Python", "SQL"]
+  }
+}

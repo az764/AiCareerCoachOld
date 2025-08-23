@@ -1,0 +1,6 @@
+Summary:
+Recent Computer Science graduate with a passion for software development. Eager to apply skills in coding, problem-solving, and learning new technologies. Proficient in Python, JavaScript, and web development tools like React and Node.js. Quick to adapt to new frameworks and eager to contribute to team success.
+
+Experience:
+
+Software Engineering Intern | TechStart | San Francisco, CA (2023): Assisted in building web applications with React and Node.js. Worked on debugging and optimizing code to improve performance.

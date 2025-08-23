@@ -1,0 +1,177 @@
+{
+    "roadmap": [
+        {
+            "week": 1,
+            "goal": "Learn Python programming for data analysis",
+            "topics": [
+                "Introduction to Python: Variables, data types, loops, and conditionals",
+                "Libraries for data science: NumPy, Pandas, Matplotlib",
+                "Data manipulation basics: Importing, cleaning, and transforming data"
+            ],
+            "practice": [
+                "Use Pandas to clean and manipulate sample datasets",
+                "Create basic visualisations using Matplotlib and Seaborn",
+                "Write Python scripts to calculate statistics on small datasets"
+            ]
+        },
+        {
+            "week": 2,
+            "goal": "Understand statistics and probability for data science",
+            "topics": [
+                "Descriptive statistics: Mean, median, mode, standard deviation",
+                "Probability basics: Conditional probability, Bayes' theorem",
+                "Distributions: Normal, binomial, and Poisson distributions",
+                "Hypothesis testing: t-tests, chi-square tests"
+            ],
+            "practice": [
+                "Analyse datasets to calculate summary statistics",
+                "Perform hypothesis tests on sample data using SciPy",
+                "Create visualisations to represent data distributions"
+            ]
+        },
+        {
+            "week": 3,
+            "goal": "Explore data visualisation techniques",
+            "topics": [
+                "Introduction to data visualisation tools: Matplotlib, Seaborn",
+                "Building charts: Bar charts, line graphs, scatter plots",
+                "Advanced visualisations: Heatmaps, pair plots, histograms"
+            ],
+            "practice": [
+                "Create visualisations using Seaborn and Matplotlib",
+                "Build a dashboard in Jupyter Notebook to display insights",
+                "Visualise trends in a real-world dataset"
+            ]
+        },
+        {
+            "week": 4,
+            "goal": "Learn SQL for data retrieval and analysis",
+            "topics": [
+                "Introduction to databases and relational models",
+                "Basic SQL queries: SELECT, WHERE, JOIN, GROUP BY",
+                "Advanced SQL concepts: Window functions, CTEs, and subqueries"
+            ],
+            "practice": [
+                "Query sample databases like Chinook or IMDb",
+                "Perform aggregations and joins on datasets using SQL",
+                "Optimise SQL queries for large datasets"
+            ]
+        },
+        {
+            "week": 5,
+            "goal": "Dive into machine learning fundamentals",
+            "topics": [
+                "Supervised vs. unsupervised learning",
+                "Key algorithms: Linear regression, logistic regression, k-means clustering",
+                "Evaluation metrics: Accuracy, precision, recall, F1-score"
+            ],
+            "practice": [
+                "Build a simple regression model using Scikit-learn",
+                "Use a dataset like Iris to classify data points",
+                "Evaluate machine learning models with confusion matrices"
+            ]
+        },
+        {
+            "week": 6,
+            "goal": "Advance machine learning knowledge",
+            "topics": [
+                "Decision trees, random forests, and gradient boosting",
+                "Hyperparameter tuning: Grid search and random search",
+                "Overfitting and regularisation: Lasso and Ridge"
+            ],
+            "practice": [
+                "Build and tune a random forest model",
+                "Apply hyperparameter tuning techniques on a Kaggle dataset",
+                "Use cross-validation to evaluate models"
+            ]
+        },
+        {
+            "week": 7,
+            "goal": "Understand deep learning fundamentals",
+            "topics": [
+                "Introduction to neural networks: Architecture and activation functions",
+                "Popular frameworks: TensorFlow, Keras, PyTorch",
+                "Optimisation techniques: Gradient descent, learning rate schedulers"
+            ],
+            "practice": [
+                "Build a neural network for image classification using Keras",
+                "Train a model on the MNIST dataset",
+                "Visualise model performance with loss and accuracy plots"
+            ]
+        },
+        {
+            "week": 8,
+            "goal": "Explore big data and cloud platforms",
+            "topics": [
+                "Introduction to big data: Hadoop, Spark, and MapReduce",
+                "Data pipelines: ETL workflows with Apache Airflow",
+                "Cloud platforms: AWS, Google Cloud, and Azure for data science"
+            ],
+            "practice": [
+                "Process large datasets using PySpark",
+                "Build an ETL pipeline with Apache Airflow",
+                "Run machine learning workflows on a cloud platform"
+            ]
+        },
+        {
+            "week": 9,
+            "goal": "Work on a real-world data science project",
+            "topics": [
+                "End-to-end data science workflow: From data collection to model deployment",
+                "Presenting insights and results to stakeholders",
+                "Documenting project findings and challenges"
+            ],
+            "practice": [
+                "Collect data from a public API and preprocess it",
+                "Train and evaluate a machine learning model on the data",
+                "Deploy the model using Flask or FastAPI"
+            ]
+        },
+        {
+            "week": 10,
+            "goal": "Prepare for data science job applications",
+            "topics": [
+                "Review of Python, SQL, and machine learning concepts",
+                "Practice common data science interview questions",
+                "Build a strong portfolio with projects and case studies"
+            ],
+            "practice": [
+                "Solve coding challenges on platforms like LeetCode or HackerRank",
+                "Conduct mock interviews focusing on data science scenarios",
+                "Publish your data science projects on GitHub or a portfolio website"
+            ]
+        }
+    ],
+    "certification": [
+        {
+            "title": "Professional Data Scientist Certification",
+            "provider": "IBM",
+            "description": "Demonstrate your expertise in data science by earning this certification, covering Python, machine learning, and deep learning concepts.",
+            "link": "https://www.coursera.org/professional-certificates/ibm-data-science",
+            "logo": "ibm.png"
+        }
+    ],
+    "resource": [
+        {
+            "title": "Python for Data Science and Machine Learning Bootcamp",
+            "provider": "Udemy",
+            "description": "A comprehensive course that covers Python, machine learning, and data analysis.",
+            "link": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+            "logo": "udemy.png"
+        },
+        {
+            "title": "Data Science Specialization",
+            "provider": "Coursera (Johns Hopkins University)",
+            "description": "Learn data science from scratch, including R programming, data visualisation, and machine learning.",
+            "link": "https://www.coursera.org/specializations/jhu-data-science",
+            "logo": "coursera.png"
+        },
+        {
+            "title": "Introduction to Machine Learning with Python",
+            "provider": "O'Reilly",
+            "description": "A hands-on guide to learning machine learning with Python.",
+            "link": "https://www.oreilly.com/library/view/introduction-to-machine/9781449369880/",
+            "logo": "oreilly.png"
+        }
+    ]
+}
